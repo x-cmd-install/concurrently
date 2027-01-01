@@ -66,7 +66,7 @@
   "releases_url": "https://api.github.com/repos/open-cli-tools/concurrently/releases{/id}",
   "deployments_url": "https://api.github.com/repos/open-cli-tools/concurrently/deployments",
   "created_at": "2015-02-05T22:27:51Z",
-  "updated_at": "2026-12-31T00:56:23Z",
+  "updated_at": "2027-01-01T06:27:56Z",
   "pushed_at": "2026-12-26T00:46:26Z",
   "git_url": "git://github.com/open-cli-tools/concurrently.git",
   "ssh_url": "git@github.com:open-cli-tools/concurrently.git",
@@ -83,11 +83,11 @@
   "has_wiki": false,
   "has_pages": false,
   "has_discussions": false,
-  "forks_count": 316,
+  "forks_count": 317,
   "mirror_url": null,
   "archived": false,
   "disabled": false,
-  "open_issues_count": 87,
+  "open_issues_count": 88,
   "license": {
     "key": "mit",
     "name": "MIT License",
@@ -109,8 +109,8 @@
     "spawn"
   ],
   "visibility": "public",
-  "forks": 316,
-  "open_issues": 87,
+  "forks": 317,
+  "open_issues": 88,
   "watchers": 7880,
   "default_branch": "main",
   "permissions": {
@@ -145,6 +145,6 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "network_count": 316,
+  "network_count": 317,
   "subscribers_count": 28
 }
